@@ -88,3 +88,18 @@
 .container #list-container li.checked::before {
     background-image: url(/images/checked.png);
 }
+.container #list-container li span {
+    position: absolute;
+    top: 5px;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+}
+.container #list-container li span:hover {
+    background-color: #edeef0;
+}
